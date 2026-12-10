@@ -123,7 +123,6 @@ An end-to-end analytics project on customer shopping data. The data is stored an
 
 ---
 
-## GitHub Activity
 
 ## GitHub Activity
 
