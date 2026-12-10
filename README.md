@@ -125,9 +125,15 @@ An end-to-end analytics project on customer shopping data. The data is stored an
 
 ## GitHub Activity
 
+## GitHub Activity
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DEV-MANUS-027&show_icons=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEV-MANUS-027&layout=compact&hide_border=true" />
+  <img src="https://ghchart.rshah.org/2ea44f/DEV-MANUS-027" alt="Contribution graph" width="90%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/DEV-MANUS-027?style=for-the-badge&logo=github&label=Followers" />
+  <img src="https://img.shields.io/badge/Public_Repos-6-181717?style=for-the-badge&logo=github" />
 </p>
 
 ---
