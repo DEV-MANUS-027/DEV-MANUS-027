@@ -41,6 +41,7 @@ What I care about most is clear communication. A result nobody understands is no
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge)
 
 **Machine Learning and AI**
 
@@ -84,7 +85,7 @@ An end-to-end analytics project on customer shopping data. The data is stored an
 **Data analysis**
 - Cleaning messy datasets: missing values, duplicates, wrong formats
 - Writing SQL with joins, subqueries and aggregations in both MySQL and PostgreSQL
-- Exploratory analysis with Pandas and Matplotlib
+- Exploratory analysis and visualisation with Pandas, Matplotlib and Seaborn
 - Building Power BI dashboards that answer a specific business question
 
 **Statistics and experimentation**
